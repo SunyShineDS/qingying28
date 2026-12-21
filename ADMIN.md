@@ -1,5 +1,8 @@
 # 轻盈 28 · 运营与远程维护说明
 
+- 线上地址：<https://sunyshineds.github.io/qingying28/>
+- 仓库：<https://github.com/SunyShineDS/qingying28>
+
 ## 一、发布方式
 
 应用是纯静态 PWA，托管在 GitHub Pages。向 `main` 分支提交后，GitHub Pages 会自动更新。用户不需要重新安装；重新打开应用，或在“我的 → 检查更新”里拉取最新内容即可。
