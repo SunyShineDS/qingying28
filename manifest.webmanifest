@@ -1,0 +1,26 @@
+{
+  "name": "轻盈 28 · 4 周减脂塑形",
+  "short_name": "轻盈28",
+  "description": "女生零基础、无跳跃、低冲击的 4 周跟练计划：打卡、饮食、体重与围度记录。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F6F1E8",
+  "theme_color": "#F6F1E8",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

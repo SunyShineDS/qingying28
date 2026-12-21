@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F6F1E8">
+  <meta name="description" content="轻盈 28：女生零基础、无跳跃、低冲击的 4 周减脂塑形跟练计划，含打卡、饮食与进度记录。">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="轻盈28">
+  <title>轻盈 28 · 4 周减脂塑形</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="icons/favicon-64.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="app-shell" id="app">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">轻</span>
+        <div class="brand-text">
+          <div class="brand-name">轻盈 28</div>
+          <div class="brand-sub">4 周减脂塑形</div>
+        </div>
+      </div>
+      <button class="icon-btn" id="installBtn" type="button" data-action="show-install" aria-label="安装到手机">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v11"></path><path d="m8 10 4 4 4-4"></path><path d="M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2"></path>
+        </svg>
+      </button>
+    </header>
+
+    <main id="main">
+      <section id="view-today" class="view active" aria-label="今日"></section>
+      <section id="view-plan" class="view" aria-label="计划"></section>
+      <section id="view-diet" class="view" aria-label="饮食"></section>
+      <section id="view-progress" class="view" aria-label="进度"></section>
+      <section id="view-settings" class="view" aria-label="我的"></section>
+    </main>
+
+    <div class="tabbar-dock">
+    <nav class="tabbar" aria-label="主导航">
+      <button type="button" class="tab is-active" data-view="today" aria-label="今日">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3v2"></path><path d="M12 19v2"></path><path d="m5.6 5.6 1.4 1.4"></path><path d="M17 17l1.4 1.4"></path><path d="M3 12h2"></path><path d="M19 12h2"></path><path d="m5.6 18.4 1.4-1.4"></path><path d="m17 7 1.4-1.4"></path><circle cx="12" cy="12" r="3.5"></circle>
+        </svg>
+        <span>今日</span>
+      </button>
+      <button type="button" class="tab" data-view="plan" aria-label="计划">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="4" y="5" width="16" height="15" rx="3"></rect><path d="M8 3v4"></path><path d="M16 3v4"></path><path d="M4 10h16"></path><path d="M8 14h3"></path><path d="M8 17h6"></path>
+        </svg>
+        <span>计划</span>
+      </button>
+      <button type="button" class="tab" data-view="diet" aria-label="饮食">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 21a8 8 0 0 0 8-8H4a8 8 0 0 0 8 8Z"></path><path d="M8 13c0-4 2-7 4-9 2 2 4 5 4 9"></path><path d="M9 7c1 .5 2 1.5 3 3 1-1.5 2-2.5 3-3"></path>
+        </svg>
+        <span>饮食</span>
+      </button>
+      <button type="button" class="tab" data-view="progress" aria-label="进度">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 19V5"></path><path d="M4 19h16"></path><path d="m7 15 4-4 3 2 4-6"></path>
+        </svg>
+        <span>进度</span>
+      </button>
+      <button type="button" class="tab" data-view="settings" aria-label="我的">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="8" r="4"></circle><path d="M4 21a8 8 0 0 1 16 0"></path>
+        </svg>
+        <span>我的</span>
+      </button>
+    </nav>
+    </div>
+  </div>
+
+  <div id="updateBanner" class="update-banner" hidden>
+    <span>新版本已就绪</span>
+    <button type="button" class="link-btn" data-action="refresh-app">立即刷新</button>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="sheet" class="sheet-backdrop" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+      <div class="sheet-head">
+        <h2 id="sheetTitle">标题</h2>
+        <button class="icon-btn" type="button" data-action="close-sheet" aria-label="关闭">✕</button>
+      </div>
+      <div id="sheetBody" class="sheet-body"></div>
+    </div>
+  </div>
+
+  <noscript><div class="noscript">这个打卡应用需要开启 JavaScript。请在浏览器中允许 JavaScript 后再打开。</div></noscript>
+</body>
+</html>

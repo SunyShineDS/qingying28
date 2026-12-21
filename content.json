@@ -1,0 +1,108 @@
+{
+  "version": "2026-12-21.1",
+  "notice": null,
+  "videos": {
+    "arms": {
+      "bvid": "BV1psW465EUY",
+      "title": "手臂塑形 · 轻哑铃",
+      "owner": "Eleni Fit",
+      "minutes": 10,
+      "cover": "covers/arms.jpg",
+      "desc": "全程站立、低冲击的普拉提风格；新手先用 500 ml–1 L 水瓶，别急着上 2 kg。",
+      "tags": ["无跳跃", "站姿", "轻哑铃"],
+      "cues": ["拿两瓶水（500 ml–1 L）", "喘了就暂停 15–30 秒", "发力呼气，不憋气"]
+    },
+    "legs": {
+      "bvid": "BV15Bn469ETB",
+      "title": "下肢塑形 · 椅子辅助",
+      "owner": "帕梅拉",
+      "minutes": 15,
+      "cover": "covers/legs.jpg",
+      "desc": "不用跳跃、不用大汗淋漓；需要一把椅子和一本厚书，扶稳再做。",
+      "tags": ["无跳跃", "椅子辅助", "新手"],
+      "cues": ["椅子稳住，书垫在脚下", "膝盖不舒服就减小幅度", "能说话就行"]
+    },
+    "yoga": {
+      "bvid": "BV1W85XzCEkw",
+      "title": "全身温和力量瑜伽",
+      "owner": "周六野",
+      "minutes": 30,
+      "cover": "covers/yoga.jpg",
+      "desc": "无器械、无跳跃、新手友好；第 1–2 周只跟 15–20 分钟，别硬撑到 30 分钟。",
+      "tags": ["无跳跃", "无器械", "温和力量"],
+      "cues": ["第 1–2 周只跟 15–20 分钟", "喘了就停下来", "动作慢一点更好"]
+    },
+    "walk": {
+      "bvid": "BV1VQG7zREy8",
+      "title": "低强度走路有氧",
+      "owner": "MIZI",
+      "minutes": 33,
+      "cover": "covers/walk.jpg",
+      "desc": "无跳跃、无深蹲、无弓步，适合饭后轻走；饭后等 30–50 分钟再开始，前两周只做 10–20 分钟。",
+      "tags": ["无跳跃", "低强度", "饭后走"],
+      "cues": ["饭后 30–50 分钟再练", "先跟 10–15 分钟", "不要追求暴汗"]
+    },
+    "baduanjin": {
+      "bvid": "BV1Hu4y1v7sL",
+      "title": "八段锦 · 呼吸与恢复",
+      "owner": "周六野",
+      "minutes": 13,
+      "cover": "covers/baduanjin.jpg",
+      "desc": "动作慢、带呼吸指导，适合恢复日或不想动的时候；做不到位的动作就小幅度。",
+      "tags": ["低强度", "呼吸引导", "恢复日"],
+      "cues": ["动作慢，不憋气", "累了就停，站坐都行", "当作最低任务"]
+    },
+    "back": {
+      "bvid": "BV1NU411S74F",
+      "title": "体态 · 背我回天堂",
+      "owner": "帕梅拉",
+      "minutes": 10,
+      "cover": "covers/back.jpg",
+      "desc": "脊柱灵活性与背部舒展，适合久坐、低头后放松；在垫子或床上做都可以。",
+      "tags": ["体态", "拉伸", "久坐舒缓"],
+      "cues": ["垫子或床上做", "不追求幅度", "腰不舒服就停"]
+    },
+    "stretch": {
+      "bvid": "BV1Do4y1H725",
+      "title": "睡前拉伸 · 灵活瑜伽",
+      "owner": "帕梅拉",
+      "minutes": 12,
+      "cover": "covers/stretch.jpg",
+      "desc": "全身拉伸，适合睡前或久坐后；做完可以直接洗漱睡觉。",
+      "tags": ["拉伸", "睡前", "久坐舒缓"],
+      "cues": ["呼吸慢下来", "不追求柔韧极限", "做完就睡"]
+    },
+    "barre": {
+      "bvid": "BV1pdgP6mESk",
+      "title": "备选 · 芭杆普拉提",
+      "owner": "周六野",
+      "minutes": 18,
+      "cover": "covers/barre.jpg",
+      "desc": "椅子辅助、低冲击无跑跳；想换动作时替代周四的腿日，或当作臀腿加练。",
+      "tags": ["无跳跃", "椅子辅助", "备选"],
+      "cues": ["扶稳椅子", "膝盖不适就减小幅度", "当作腿日替代"]
+    }
+  },
+  "dayPlan": [
+    { "day": 1, "key": "arms", "note": "水瓶当哑铃" },
+    { "day": 2, "key": "walk", "note": "饭后 30–50 分钟" },
+    { "day": 3, "key": "baduanjin", "note": "慢一点，不憋气" },
+    { "day": 4, "key": "legs", "note": "椅子 + 厚书" },
+    { "day": 5, "key": "walk", "note": "饭后 30–50 分钟" },
+    { "day": 6, "key": "yoga", "note": "第 1–2 周只跟一半" },
+    { "day": 7, "key": "back", "alt": "stretch", "note": "背 / 拉伸二选一" }
+  ],
+  "weekInfo": {
+    "1": { "range": "10–15 分钟", "intensity": "3–4 / 10", "focus": "建立习惯", "text": "先学动作，长视频只跟一半；水瓶当哑铃，不追求暴汗。" },
+    "2": { "range": "15–20 分钟", "intensity": "4–5 / 10", "focus": "完整跟练", "text": "手臂、腿视频尽量完整跟完；走路加到 15–20 分钟。" },
+    "3": { "range": "20–25 分钟", "intensity": "5–6 / 10", "focus": "延长时长", "text": "周六温和瑜伽跟完 30 分钟；手臂轻松可换 1–2 kg 哑铃。" },
+    "4": { "range": "20–30 分钟", "intensity": "5–6 / 10", "focus": "稳定巩固", "text": "保持 3 天力量 + 2 天走路 + 2 天恢复；周末量腰围、拍照。" }
+  },
+  "checkItems": [
+    { "key": "workout", "label": "跟练", "sub": "今天动一动；只做 5 分钟也算" },
+    { "key": "water", "label": "喝水", "sub": "全天 1.5–2 L" },
+    { "key": "protein", "label": "早餐有蛋白", "sub": "蛋 / 奶 / 豆浆，别只吃碳水" },
+    { "key": "walk", "label": "餐后走", "sub": "10–15 分钟，不喘" },
+    { "key": "sleep", "label": "睡够", "sub": "7–9 小时" }
+  ]
+}
