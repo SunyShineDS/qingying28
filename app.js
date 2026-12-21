@@ -362,7 +362,9 @@
       if (manual) toast('当前浏览器不支持检查更新');
       return Promise.resolve();
     }
-    return fetch('content.json', { cache: 'no-store' })
+    const contentUrl = new URL('content.json', location.href);
+    contentUrl.searchParams.set('t', String(Date.now()));
+    return fetch(contentUrl.href, { cache: 'no-store' })
       .then(res => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         return res.json();

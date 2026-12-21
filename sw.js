@@ -1,5 +1,5 @@
 /* 轻盈 28 · offline-first service worker */
-const CACHE = 'qingying28-v5';
+const CACHE = 'qingying28-v6';
 const ASSETS = [
   './',
   './index.html',
@@ -45,14 +45,15 @@ self.addEventListener('fetch', event => {
   // Content/config is network-first so remote edits show up on the next open,
   // while the cached copy keeps the app usable offline.
   if (url.pathname.endsWith('/content.json')) {
+    const contentUrl = new URL('./content.json', self.location.href).href;
     event.respondWith(
       fetch(request).then(response => {
         if (response && response.ok) {
           const copy = response.clone();
-          caches.open(CACHE).then(cache => cache.put(request, copy));
+          caches.open(CACHE).then(cache => cache.put(contentUrl, copy));
         }
         return response;
-      }).catch(() => caches.match(request))
+      }).catch(() => caches.match(contentUrl))
     );
     return;
   }
