@@ -1,5 +1,5 @@
 /* 轻盈 28 · offline-first service worker */
-const CACHE = 'qingying28-v6';
+const CACHE = 'qingying28-v7';
 const ASSETS = [
   './',
   './index.html',
@@ -19,7 +19,13 @@ const ASSETS = [
   './covers/baduanjin.jpg',
   './covers/back.jpg',
   './covers/stretch.jpg',
-  './covers/barre.jpg'
+  './covers/barre.jpg',
+  './covers/fb0.jpg',
+  './covers/fbA.jpg',
+  './covers/fbB.jpg',
+  './covers/upper.jpg',
+  './covers/lower.jpg',
+  './covers/cardio.jpg'
 ];
 
 self.addEventListener('install', event => {

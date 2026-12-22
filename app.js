@@ -84,24 +84,123 @@
       desc: '椅子辅助、低冲击无跑跳；想换动作时替代周四的腿日，或当作臀腿加练。',
       tags: ['无跳跃', '椅子辅助', '备选'],
       cues: ['扶稳椅子', '膝盖不适就减小幅度', '当作腿日替代']
+    },
+    fb0: {
+      bvid: 'BV1VMF5z5Ee2',
+      title: '全身哑铃 · 初阶 10 分钟',
+      owner: '游书庭',
+      minutes: 10,
+      cover: 'covers/fb0.jpg',
+      desc: '第 1 周入门用：30 秒做、10 秒休，无跳跃、不伤膝。用 2 kg 即可，先跟完一轮，最多两轮。',
+      tags: ['无跳跃', '全身', '入门'],
+      cues: ['2 kg 哑铃，动作慢一点', '先做 1 轮，状态好再做第 2 轮', '能说短句，不追求力竭']
+    },
+    fbA: {
+      bvid: 'BV1UmXQBdEaR',
+      title: '全身哑铃 · 力量 A',
+      owner: 'Valerie Logan',
+      minutes: 20,
+      cover: 'covers/fbA.jpg',
+      desc: '20 分钟全身哑铃，无跳跃、无重复，含热身和放松；参考重量 4 kg，你用 2 kg 即可。',
+      tags: ['无跳跃', '全身力量', '含热身'],
+      cues: ['2 kg 哑铃，先做 2 组', '动作慢、控制住，别甩', '第 4 周减量：少做 1 组']
+    },
+    fbB: {
+      bvid: 'BV1yUcvz8Eox',
+      title: '全身哑铃 · 力量 B',
+      owner: 'MonikaFit',
+      minutes: 20,
+      cover: 'covers/fbB.jpg',
+      desc: '全程站立、低冲击、无重复的全身塑形；UP 主用 2.5 kg，你用 2 kg 正好。',
+      tags: ['站姿', '低冲击', '全身塑形'],
+      cues: ['2 kg 哑铃', '全程站立、少量空间', '保持能说短句']
+    },
+    upper: {
+      bvid: 'BV1HiEE6KEcn',
+      title: '上肢哑铃 · 体态与肩背',
+      owner: 'Bigsis',
+      minutes: 25,
+      cover: 'covers/upper.jpg',
+      desc: '上肢哑铃训练，兼顾肩背和圆肩驼背；第 2 周先跟 15–20 分钟，第 3 周再跟完。',
+      tags: ['上肢', '体态', '哑铃'],
+      cues: ['2 kg 哑铃', '第 1 次先跟 15 分钟', '肩颈放松，不耸肩']
+    },
+    lower: {
+      bvid: 'BV1rgrXBDESQ',
+      title: '臀腿哑铃 · 下肢力量',
+      owner: 'ALEX',
+      minutes: 20,
+      cover: 'covers/lower.jpg',
+      desc: '哑铃臀腿跟练，新手到进阶都能做；2 kg 较轻，重点放在慢速、停顿和动作标准。',
+      tags: ['臀腿', '哑铃', '新手友好'],
+      cues: ['2 kg 哑铃', '下蹲慢一点，膝盖不内扣', '每动作 2 组起步']
+    },
+    cardio: {
+      bvid: 'BV1kts5zoErK',
+      title: '站立有氧 · 中等强度',
+      owner: 'Eleni Fit',
+      minutes: 30,
+      cover: 'covers/cardio.jpg',
+      desc: '无跳跃、全程站立的燃脂有氧；第 1 周先跟 15–20 分钟，之后逐步加到 25–30 分钟。',
+      tags: ['无跳跃', '站姿', '中等强度'],
+      cues: ['第 1 周跟 15–20 分钟', '能说短句，咽干就停', '第 3 周可加 2 段 30 秒快走']
     }
   };
 
   const DEFAULT_DAY_PLAN = [
-    { day: 1, key: 'arms', note: '水瓶当哑铃' },
-    { day: 2, key: 'walk', note: '饭后 30–50 分钟' },
-    { day: 3, key: 'baduanjin', note: '慢一点，不憋气' },
-    { day: 4, key: 'legs', note: '椅子 + 厚书' },
-    { day: 5, key: 'walk', note: '饭后 30–50 分钟' },
-    { day: 6, key: 'yoga', note: '第 1–2 周只跟一半' },
-    { day: 7, key: 'back', alt: 'stretch', note: '背 / 拉伸二选一' }
+    { day: 1, key: 'fb0', note: '2 kg；1–2 轮' },
+    { day: 2, key: 'cardio', note: '先跟 15–20 分钟' },
+    { day: 3, key: 'arms', note: '2 kg；只做 1–2 组' },
+    { day: 4, key: 'baduanjin', note: '慢一点，不憋气' },
+    { day: 5, key: 'legs', note: '椅子辅助；2 kg 可不拿' },
+    { day: 6, key: 'walk', note: '20–30 分钟' },
+    { day: 7, key: 'stretch', note: '也可以直接休息' }
   ];
 
+  const DEFAULT_WEEK_DAYS = {
+    1: [
+      { day: 1, key: 'fb0', note: '2 kg；1–2 轮' },
+      { day: 2, key: 'cardio', note: '先跟 15–20 分钟' },
+      { day: 3, key: 'arms', note: '2 kg；只做 1–2 组' },
+      { day: 4, key: 'baduanjin', note: '慢一点，不憋气' },
+      { day: 5, key: 'legs', note: '椅子辅助；2 kg 可不拿' },
+      { day: 6, key: 'walk', note: '20–30 分钟' },
+      { day: 7, key: 'stretch', note: '也可以直接休息' }
+    ],
+    2: [
+      { day: 1, key: 'fbA', note: '2 kg；跟完，2 组' },
+      { day: 2, key: 'cardio', note: '20–25 分钟' },
+      { day: 3, key: 'upper', note: '2 kg；先跟 15–20 分钟' },
+      { day: 4, key: 'baduanjin', note: '慢一点，不憋气' },
+      { day: 5, key: 'lower', note: '2 kg；2 组，慢速' },
+      { day: 6, key: 'walk', note: '25–30 分钟' },
+      { day: 7, key: 'stretch', note: '也可以直接休息' }
+    ],
+    3: [
+      { day: 1, key: 'fbB', note: '2 kg；2–3 组' },
+      { day: 2, key: 'cardio', note: '25–30 分钟；可加 2×30 秒快走' },
+      { day: 3, key: 'upper', note: '2 kg；跟完 25 分钟' },
+      { day: 4, key: 'baduanjin', note: '慢一点，不憋气' },
+      { day: 5, key: 'lower', note: '2 kg；3 组或加停顿' },
+      { day: 6, key: 'walk', note: '30 分钟' },
+      { day: 7, key: 'stretch', note: '也可以直接休息' }
+    ],
+    4: [
+      { day: 1, key: 'fbA', note: '减量：少做 1 组' },
+      { day: 2, key: 'cardio', note: '20 分钟' },
+      { day: 3, key: 'arms', alt: 'back', note: '减量：手臂 10 分钟，或换背部拉伸' },
+      { day: 4, key: 'baduanjin', note: '慢一点，不憋气' },
+      { day: 5, key: 'lower', note: '减量：跟 10–15 分钟' },
+      { day: 6, key: 'walk', note: '20 分钟' },
+      { day: 7, key: 'stretch', note: '也可以直接休息' }
+    ]
+  };
+
   const DEFAULT_WEEK_INFO = {
-    1: { range: '10–15 分钟', intensity: '3–4 / 10', focus: '建立习惯', text: '先学动作，长视频只跟一半；水瓶当哑铃，不追求暴汗。' },
-    2: { range: '15–20 分钟', intensity: '4–5 / 10', focus: '完整跟练', text: '手臂、腿视频尽量完整跟完；走路加到 15–20 分钟。' },
-    3: { range: '20–25 分钟', intensity: '5–6 / 10', focus: '延长时长', text: '周六温和瑜伽跟完 30 分钟；手臂轻松可换 1–2 kg 哑铃。' },
-    4: { range: '20–30 分钟', intensity: '5–6 / 10', focus: '稳定巩固', text: '保持 3 天力量 + 2 天走路 + 2 天恢复；周末量腰围、拍照。' }
+    1: { range: '10–20 分钟', intensity: '3–4 / 10', focus: '适应：把动作做对', text: '先学动作，2 kg 哑铃；力量日 1–2 组，有氧 15–20 分钟。能说短句即可。' },
+    2: { range: '15–25 分钟', intensity: '4–5 / 10', focus: '稳定：把时长跟完', text: '全身、上肢、臀腿各一次；上肢先跟 15–20 分钟，有氧 20–25 分钟。' },
+    3: { range: '20–30 分钟', intensity: '5–6 / 10', focus: '加强：加一点', text: '力量日 2–3 组、动作放慢；有氧 25–30 分钟，可加 2 段 30 秒快走（看咽喉反应）。' },
+    4: { range: '15–25 分钟', intensity: '4–5 / 10', focus: '减量 + 测试', text: '力量日少做 1 组，有氧 20 分钟；周末测 12RM、量围度、拍照，不拼力竭。' }
   };
 
   const DEFAULT_CHECK_ITEMS = [
@@ -112,13 +211,72 @@
     { key: 'sleep', label: '睡够', sub: '7–9 小时' }
   ];
 
+  const DEFAULT_STAGE_GUIDE = {
+    id: 'stage-2026-12-v2',
+    title: '本阶段说明 · 4 周适应与进阶',
+    subtitle: '开始前先花 1 分钟看完：这 4 周怎么排、为什么这样排、数据怎么保护。',
+    sections: [
+      {
+        title: '你的目标与边界',
+        text: '女生、零基础、室内不扰民；目标是减脂塑形、体态更好，不是练大肌肉。只有一对 2 kg 固定哑铃，膝盖、腰、肩没有旧伤；有轻度慢性咽炎，可以到中等强度，但不追求气喘。'
+      },
+      {
+        title: '每周怎么排',
+        text: '3 天哑铃力量 + 2 天中等强度有氧 + 2 天恢复/休息：',
+        items: [
+          '周一：全身哑铃（逐步从 10 分钟初阶过渡到 20 分钟）',
+          '周二：中等强度站立有氧（15–30 分钟，按周递进）',
+          '周三：上肢 + 肩背体态（哑铃）',
+          '周四：八段锦 / 呼吸恢复（10–15 分钟）',
+          '周五：臀腿哑铃（2 kg 固定重量：慢速、停顿、单侧）',
+          '周六：低强度走路 / 饭后散步（20–30 分钟）',
+          '周日：拉伸或直接休息'
+        ]
+      },
+      {
+        title: '4 周怎么递进',
+        text: '动作模式保留，刺激每周变一点；不是四周每天完全一样：',
+        items: [
+          '第 1 周：适应——2 kg、1–2 组、10–20 分钟，先学动作',
+          '第 2 周：稳定——力量跟完视频，有氧 20–25 分钟',
+          '第 3 周：加强——力量 2–3 组、放慢动作；有氧可加 2 段 30 秒快走',
+          '第 4 周：减量 + 测试——力量少做 1 组，有氧 20 分钟；测 12RM、量围度、拍照'
+        ]
+      },
+      {
+        title: '为什么这样设计',
+        text: '每周 3 次全身/分化力量是最常用的新手频率：既能给肌肉足够刺激，又留出恢复；2 天有氧增加能量消耗、提高心肺；2 天恢复帮助你坚持。哑铃只有 2 kg 时，用慢速下放、底部停顿、增加组数/次数、单腿动作来提高难度，而不是盲目加重量。'
+      },
+      {
+        title: '强度与咽喉',
+        text: '目标强度约 4–6/10：能说短句、略微喘，但说到说不出话就停。运动前喝点温水，尽量鼻吸口呼，避免冷风直吹；如果咽干、咳嗽、咽痛明显，就切到轻量版或恢复日。急性咽炎、发热或明显不适时休息。'
+      },
+      {
+        title: '每周会怎么调',
+        text: '每次练完记录「轻松 / 刚好 / 太累」和「咽喉呼吸感受」。每周复盘：力量完成 3/3 且多数轻松/刚好 → 按计划进入下一周；有 2 次以上太累或明显不适 → 下周自动建议轻量版；完成 ≤1 次 → 下周先把时长降到 15 分钟。调整会显示在今日页，你也可以按原计划练。'
+      },
+      {
+        title: '数据怎么保护',
+        text: '更新内容或页面不会清掉你的打卡、体重和围度。升级前会自动做一份本地备份；「我的 → 数据备份」里可以查看历史备份、导出文件。导入默认合并，同一天以文件为准；恢复备份会先备份当前状态。'
+      },
+      {
+        title: '4 周之后',
+        text: '第 4 周结束会显示阶段完成；之后可以先按第 4 周巩固，或从今天重新开始一轮（保留历史数据）。等你有反馈，我们再决定是否进入下一阶段或调整计划。'
+      }
+    ]
+  };
+
   let VIDEOS = clone(DEFAULT_VIDEOS);
+  let WEEK_DAYS = clone(DEFAULT_WEEK_DAYS);
   let DAY_PLAN = clone(DEFAULT_DAY_PLAN);
   let WEEK_INFO = clone(DEFAULT_WEEK_INFO);
   let CHECK_ITEMS = clone(DEFAULT_CHECK_ITEMS);
-  let contentMeta = { version: '', notice: null };
+  let contentMeta = { version: '', stageGuide: null, notice: null };
 
   const STORAGE_KEY = 'qingying28.v1';
+  const BACKUP_KEY = 'qingying28.backups.v1';
+  const SCHEMA_VERSION = 2;
+  const MAX_BACKUPS = 5;
   const WEEKDAYS = ['周日', '周一', '周二', '周三', '周四', '周五', '周六'];
 
   const ICON = {
@@ -193,8 +351,19 @@
   }
 
   function targetNote(key, week) {
-    if (key === 'walk') return week === 1 ? '本周只跟 10–15 分钟' : '本周跟 15–20 分钟';
-    if (key === 'yoga') return week <= 2 ? '本周只跟 15–20 分钟' : '本周跟完 30 分钟';
+    if (key === 'cardio') {
+      if (week === 1) return '本周先跟 15–20 分钟';
+      if (week === 2) return '本周 20–25 分钟';
+      if (week === 3) return '本周 25–30 分钟，可加 2 段快走';
+      return '本周 20 分钟';
+    }
+    if (key === 'upper') {
+      if (week <= 2) return '本周先跟 15–20 分钟';
+      if (week === 3) return '本周跟完 25 分钟';
+      return '本周减量：15 分钟';
+    }
+    if (key === 'lower' && week === 3) return '本周 3 组或加停顿';
+    if (key === 'lower' && week === 4) return '本周减量：10–15 分钟';
     return '';
   }
 
@@ -215,9 +384,13 @@
    * ------------------------------------------------------------------ */
   function freshState() {
     return {
-      version: 1,
+      schemaVersion: SCHEMA_VERSION,
       startDate: todayStr(),
+      legacyStartDate: null,
+      stageGuideId: '',
       checks: {},
+      status: {},
+      feedback: {},
       weights: [],
       measures: [],
       settings: { reminderTime: '19:30' }
@@ -233,8 +406,23 @@
   function normalizeState(raw) {
     const base = freshState();
     if (!raw || typeof raw !== 'object') return base;
-    const startDate = typeof raw.startDate === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(raw.startDate) ? raw.startDate : base.startDate;
+
+    let startDate = typeof raw.startDate === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(raw.startDate) ? raw.startDate : base.startDate;
+    let legacyStartDate = typeof raw.legacyStartDate === 'string' ? raw.legacyStartDate : null;
+    const isLegacy = !raw.schemaVersion || Number(raw.schemaVersion) < SCHEMA_VERSION;
+    if (isLegacy) {
+      const dayDiff = diffDays(startDate, todayStr());
+      // 旧计划如果已经走完或过期，新阶段从升级当天开始；旧记录仍按日期保留。
+      if (dayDiff > 27) {
+        if (!legacyStartDate) legacyStartDate = startDate;
+        startDate = todayStr();
+      }
+    }
+
     const checks = raw.checks && typeof raw.checks === 'object' ? raw.checks : {};
+    const status = raw.status && typeof raw.status === 'object' ? raw.status : {};
+    const feedback = raw.feedback && typeof raw.feedback === 'object' ? raw.feedback : {};
+
     let weights = Array.isArray(raw.weights) ? raw.weights : [];
     weights = weights
       .filter(w => w && typeof w.date === 'string' && Number.isFinite(Number(w.kg)) && Number(w.kg) > 0)
@@ -243,23 +431,103 @@
     measures = measures
       .filter(m => m && typeof m.date === 'string')
       .map(m => ({ date: m.date, waist: numOrNull(m.waist), arm: numOrNull(m.arm), hip: numOrNull(m.hip) }));
+
     const reminderTime = raw.settings && typeof raw.settings.reminderTime === 'string' && /^\d{2}:\d{2}$/.test(raw.settings.reminderTime)
       ? raw.settings.reminderTime
       : base.settings.reminderTime;
+
     return {
-      version: 1,
+      ...raw,
+      schemaVersion: SCHEMA_VERSION,
       startDate,
+      legacyStartDate,
+      stageGuideId: typeof raw.stageGuideId === 'string' ? raw.stageGuideId : '',
       checks,
+      status,
+      feedback,
       weights: dedupeByDate(weights),
       measures: dedupeByDate(measures),
       settings: { reminderTime }
     };
   }
 
+  function mergeStateFromImport(current, incomingRaw) {
+    const incoming = normalizeState(incomingRaw);
+    const currentHasData = Object.keys(current.checks || {}).length || (current.weights || []).length || (current.measures || []).length;
+    const next = {
+      ...current,
+      checks: { ...(current.checks || {}), ...(incoming.checks || {}) },
+      status: { ...(current.status || {}), ...(incoming.status || {}) },
+      feedback: { ...(current.feedback || {}), ...(incoming.feedback || {}) },
+      weights: dedupeByDate([...(current.weights || []), ...(incoming.weights || [])]),
+      measures: dedupeByDate([...(current.measures || []), ...(incoming.measures || [])])
+    };
+    if (!currentHasData) {
+      next.startDate = incoming.startDate;
+      next.settings = { ...current.settings, ...incoming.settings };
+    }
+    return next;
+  }
+
+  function readBackups() {
+    try {
+      const raw = localStorage.getItem(BACKUP_KEY);
+      const list = raw ? JSON.parse(raw) : [];
+      return Array.isArray(list) ? list : [];
+    } catch (err) {
+      return [];
+    }
+  }
+
+  function writeBackups(list) {
+    try {
+      localStorage.setItem(BACKUP_KEY, JSON.stringify(list.slice(0, MAX_BACKUPS)));
+    } catch (err) {
+      // Storage full: skip backup rather than break the app.
+    }
+  }
+
+  function addBackup(label, snapshot) {
+    try {
+      const data = snapshot || state;
+      if (!data) return null;
+      const list = readBackups();
+      const item = {
+        id: `${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+        createdAt: new Date().toISOString(),
+        label,
+        data: JSON.parse(JSON.stringify(data))
+      };
+      list.unshift(item);
+      writeBackups(list);
+      return item;
+    } catch (err) {
+      return null;
+    }
+  }
+
+  function ensureDailyBackup() {
+    try {
+      const hasData = Object.keys(state.checks || {}).length || state.weights.length || state.measures.length;
+      if (!hasData) return;
+      const today = todayStr();
+      const exists = readBackups().some(b => b.label === '每日自动备份' && String(b.createdAt || '').slice(0, 10) === today);
+      if (!exists) addBackup('每日自动备份', state);
+    } catch (err) {
+      // Backups are best-effort.
+    }
+  }
+
   function loadState() {
     try {
       const raw = localStorage.getItem(STORAGE_KEY);
-      return raw ? normalizeState(JSON.parse(raw)) : freshState();
+      if (!raw) return freshState();
+      const parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== 'object') return freshState();
+      if (!parsed.schemaVersion || Number(parsed.schemaVersion) < SCHEMA_VERSION) {
+        addBackup('升级前自动备份', parsed);
+      }
+      return normalizeState(parsed);
     } catch (err) {
       return freshState();
     }
@@ -274,6 +542,8 @@
   }
 
   let state = loadState();
+  ensureDailyBackup();
+  saveState();
   let ui = { view: 'today', planWeek: null };
   let deferredPrompt = null;
 
@@ -283,6 +553,29 @@
 
   function isDone(date) {
     return !!checkOf(date).workout;
+  }
+
+  function statusOf(date) {
+    return state.status[date] || 'normal';
+  }
+
+  function setStatus(date, value) {
+    if (!value || value === 'normal') delete state.status[date];
+    else state.status[date] = value;
+    saveState();
+  }
+
+  function isRestDay(date) {
+    return statusOf(date) === 'rest';
+  }
+
+  function feedbackOf(date) {
+    return state.feedback[date] || {};
+  }
+
+  function setFeedback(date, key, value) {
+    state.feedback[date] = { ...feedbackOf(date), [key]: value };
+    saveState();
   }
 
   function setCheck(date, key, value) {
@@ -314,9 +607,9 @@
 
   function currentStreak() {
     let date = todayStr();
-    if (!isDone(date)) date = addDays(date, -1);
+    if (!isDone(date) && !isRestDay(date)) date = addDays(date, -1);
     let n = 0;
-    while (isDone(date)) {
+    while (isDone(date) || isRestDay(date)) {
       n += 1;
       date = addDays(date, -1);
     }
@@ -327,12 +620,34 @@
     return Object.values(state.checks).filter(c => c && c.workout).length;
   }
 
+  function totalRestDays() {
+    return Object.values(state.status).filter(v => v === 'rest').length;
+  }
+
+  const STRENGTH_KEYS = ['arms', 'legs', 'fb0', 'fbA', 'fbB', 'upper', 'lower'];
+  function isStrengthKey(key) {
+    return STRENGTH_KEYS.includes(key);
+  }
+
+  function stageGuide() {
+    return contentMeta.stageGuide || DEFAULT_STAGE_GUIDE;
+  }
+
   function sortedWeights() {
     return [...state.weights].sort((a, b) => a.date.localeCompare(b.date));
   }
 
   function sortedMeasures() {
     return [...state.measures].sort((a, b) => a.date.localeCompare(b.date));
+  }
+
+  function daysForWeek(week) {
+    const list = WEEK_DAYS[week];
+    return Array.isArray(list) && list.length === 7 ? list : DAY_PLAN;
+  }
+
+  function dayFor(week, idx) {
+    return { ...(DAY_PLAN[idx] || {}), ...(daysForWeek(week)[idx] || {}) };
   }
 
   function planInfo(dateStr) {
@@ -346,13 +661,95 @@
       dayNumber,
       week,
       idx,
-      day: DAY_PLAN[idx],
+      day: dayFor(week, idx),
       finished: dayNumber > 28
     };
   }
 
   function weekDates(week) {
     return Array.from({ length: 7 }, (_, i) => addDays(state.startDate, (week - 1) * 7 + i));
+  }
+
+  function weekStats(week) {
+    const days = daysForWeek(week);
+    const dates = weekDates(week);
+    let strengthPlanned = 0;
+    let strengthDone = 0;
+    let hard = 0;
+    let throatBad = 0;
+    let throatMild = 0;
+    let easy = 0;
+    let ok = 0;
+    let rest = 0;
+    let feedbackCount = 0;
+    days.forEach((day, i) => {
+      const date = dates[i];
+      const fb = feedbackOf(date);
+      if (isStrengthKey(day.key)) {
+        strengthPlanned += 1;
+        if (isDone(date)) strengthDone += 1;
+      }
+      if (fb.intensity === 'hard') hard += 1;
+      if (fb.intensity === 'easy') easy += 1;
+      if (fb.intensity === 'ok') ok += 1;
+      if (fb.throat === 'bad') throatBad += 1;
+      if (fb.throat === 'mild') throatMild += 1;
+      if (fb.intensity) feedbackCount += 1;
+      if (isRestDay(date)) rest += 1;
+    });
+    return { dates, days, strengthPlanned, strengthDone, hard, throatBad, throatMild, easy, ok, rest, feedbackCount };
+  }
+
+  function getWeekModifier(week) {
+    if (week <= 1) return null;
+    const prev = weekStats(week - 1);
+    if (prev.strengthDone <= 1) {
+      return {
+        type: 'lite',
+        label: '轻量版',
+        text: '上周力量完成较少：本周先把时长降下来，力量日做 1–2 组、有氧 15–20 分钟，先恢复节奏。'
+      };
+    }
+    if (prev.hard >= 2 || prev.throatBad >= 1 || prev.throatMild >= 2) {
+      return {
+        type: 'lite',
+        label: '轻量版',
+        text: '上周有太累或咽喉/呼吸不适：本周力量日少做 1 组，有氧不加快速段；如果不舒服继续休息。'
+      };
+    }
+    if (prev.strengthDone >= 3 && prev.feedbackCount >= 2 && prev.hard === 0 && prev.throatBad === 0 && prev.throatMild === 0) {
+      return {
+        type: 'plus',
+        label: '状态不错',
+        text: '上周力量 3/3、反馈稳定：本周按计划走；如果觉得轻松，可多做 1 组或每次多 2 次，仍然以能说短句为准。'
+      };
+    }
+    return {
+      type: 'normal',
+      label: '按计划',
+      text: '上周节奏平稳：本周按原计划进入下一周。'
+    };
+  }
+
+  function stageSummary() {
+    const summary = {
+      done: 0, rest: 0, strengthDone: 0, strengthPlanned: 0,
+      hard: 0, easy: 0, ok: 0, throatBad: 0, throatMild: 0, feedbackCount: 0
+    };
+    for (let w = 1; w <= 4; w += 1) {
+      const s = weekStats(w);
+      summary.done += s.dates.filter(d => isDone(d)).length;
+      summary.rest += s.rest;
+      summary.strengthDone += s.strengthDone;
+      summary.strengthPlanned += s.strengthPlanned;
+      summary.hard += s.hard;
+      summary.easy += s.easy;
+      summary.ok += s.ok;
+      summary.throatBad += s.throatBad;
+      summary.throatMild += s.throatMild;
+      summary.feedbackCount += s.feedbackCount;
+    }
+    return summary;
   }
 
   let lastRemoteVersion = '';
@@ -383,6 +780,17 @@
           DAY_PLAN = DEFAULT_DAY_PLAN.map((fallback, i) => ({ ...fallback, ...(data.dayPlan[i] || {}) }));
         }
 
+        const nextWeekDays = clone(DEFAULT_WEEK_DAYS);
+        if (data.weekDays && typeof data.weekDays === 'object') {
+          [1, 2, 3, 4].forEach(w => {
+            const days = data.weekDays[w] || data.weekDays[String(w)];
+            if (Array.isArray(days) && days.length === 7) {
+              nextWeekDays[w] = DEFAULT_WEEK_DAYS[w].map((fallback, i) => ({ ...fallback, ...(days[i] || {}) }));
+            }
+          });
+        }
+        WEEK_DAYS = nextWeekDays;
+
         const nextWeek = clone(DEFAULT_WEEK_INFO);
         if (data.weekInfo && typeof data.weekInfo === 'object') {
           Object.keys(data.weekInfo).forEach(key => {
@@ -396,7 +804,7 @@
         }
 
         const previous = lastRemoteVersion;
-        contentMeta = { version: data.version || '', notice: data.notice || null };
+        contentMeta = { version: data.version || '', notice: data.notice || null, stageGuide: data.stageGuide || null };
         lastRemoteVersion = contentMeta.version || '';
         render();
         if (manual) toast('已检查更新');
@@ -443,30 +851,34 @@
     const day = info.day;
     const v = VIDEOS[day.key];
     const c = checkOf(today);
+    const status = statusOf(today);
+    const rest = status === 'rest';
     const done = !!c.workout;
     const streak = currentStreak();
     const wi = WEEK_INFO[week];
     const dateList = weekDates(week);
-    const weekDone = dateList.filter(d => isDone(d)).length;
+    const weekActive = dateList.filter(d => isDone(d) || isRestDay(d)).length;
     const checksDone = CHECK_ITEMS.filter(item => !!c[item.key]).length;
     const target = targetNote(day.key, week);
-    const pageTitle = info.finished ? '28 天完成，继续保持' : (done ? '今天已经动过了' : '今天，轻一点');
-    const pageSub = info.finished
-      ? '完整走完了一轮；接下来想继续就继续，想休息也完全没问题。'
-      : '能完整说一句话，就是今天的好强度。';
+    const modifier = getWeekModifier(week);
+    const fb = feedbackOf(today);
+    const pageTitle = rest ? '今天先休息' : info.finished ? '4 周阶段完成，继续保持' : (done ? '今天已经动过了' : '今天，动一动');
+    const pageSub = rest ? '不舒服或状态很差时，休息是计划的一部分。' : '先判断今天的状态再开始；能说短句就是好强度。';
 
     const chips = [];
-    if (info.finished) chips.push('<span class="chip rose">28 天完成 🎉</span>');
+    if (info.finished) chips.push('<span class="chip rose">4 周阶段完成 🎉</span>');
     else chips.push(`<span class="chip sage">第 ${week} 周 · D${day.day}</span>`);
     chips.push(`<span class="chip">${cnDate(today)}</span>`);
     if (streak > 0) chips.push(`<span class="chip rose">连续 ${streak} 天</span>`);
+    if (rest) chips.push('<span class="chip">今天休息</span>');
 
     const weekDots = dateList.map((d, i) => {
       const doneDay = isDone(d);
+      const restDay = isRestDay(d);
       const isToday = d === today;
       return `
         <div class="week-day ${isToday ? 'is-today' : ''}">
-          <span class="week-dot ${doneDay ? 'done' : ''} ${isToday ? 'today' : ''}">D${i + 1}</span>
+          <span class="week-dot ${doneDay ? 'done' : restDay ? 'rest' : ''} ${isToday ? 'today' : ''}">D${i + 1}</span>
           <small>${shortDate(d)}</small>
         </div>`;
     }).join('');
@@ -474,7 +886,10 @@
     const checks = CHECK_ITEMS.map(item => {
       const checked = !!c[item.key];
       let sub = item.sub;
-      if (item.key === 'workout' && checked) sub = `今天已记录${c.level === 'min' ? '（轻量完成）' : '完成'}`;
+      if (item.key === 'workout') {
+        if (rest) sub = '今天按休息记录，不用跟练';
+        else if (checked) sub = `今天已记录${c.level === 'min' ? '（轻量完成）' : '完成'}`;
+      }
       return `
         <button type="button" class="check-row ${item.key === 'workout' && c.level === 'min' ? 'done-min' : ''}"
           role="checkbox" aria-checked="${checked}" data-action="toggle-check" data-key="${item.key}">
@@ -494,27 +909,39 @@
       noticeHtml = `<div class="notice-card"><span>${esc(contentMeta.notice.text)}</span>${noticeUrl ? `<a href="${esc(noticeUrl)}" target="_blank" rel="noopener">${esc(contentMeta.notice.label || '查看')}</a>` : ''}</div>`;
     }
 
-    return `
-      <div class="page-head">
-        <div class="eyebrow">${greeting()} · 轻盈 28</div>
-        <h1 class="page-title">${pageTitle}</h1>
-        <p class="page-sub">${pageSub}</p>
-        <div class="top-chips">${chips.join('')}</div>
-      </div>
+    const statusCard = `
+      <div class="status-card card">
+        <div class="status-q">今天有没有不舒服，或者状态很差、不想做？</div>
+        <div class="status-options">
+          <button type="button" class="status-opt ${status === 'normal' ? 'active' : ''}" data-action="set-status" data-status="normal">没有，正常练</button>
+          <button type="button" class="status-opt ${status === 'light' ? 'active' : ''}" data-action="set-status" data-status="light">有一点，想轻一点</button>
+          <button type="button" class="status-opt ${status === 'rest' ? 'active' : ''}" data-action="set-status" data-status="rest">很难受，今天休息</button>
+        </div>
+      </div>`;
 
-      ${noticeHtml}
+    const lightTip = status === 'light' ? `
+      <div class="tip-card light-tip">
+        <div class="tip-label">今天按轻量版</div>
+        <p class="tip-text">只做原计划的一半：力量 1–2 组、有氧 10–15 分钟，去掉快段；也可以换成八段锦/拉伸 10 分钟。能说短句就好。</p>
+      </div>` : '';
 
-      ${info.finished ? `
-      <div class="card card-pad" style="margin-bottom:14px;background:linear-gradient(135deg,#F2F8F0,#FFFDF8);border-color:#DCE8D9">
-        <b style="font-size:13px">28 天走完了 🌿</b>
-        <div class="small-note" style="margin:5px 0 11px">你不需要每天都做到满分；能回来继续，就已经很了不起。</div>
-        <button class="btn soft small" type="button" data-action="restart-plan">再来一轮（保留记录）</button>
-      </div>` : ''}
+    const restCard = `
+      <div class="card rest-card">
+        <div class="rest-icon">🌿</div>
+        <h2 class="rest-title">今天先休息</h2>
+        <p class="rest-text">身体不舒服或状态很差的时候，休息是计划的一部分；今天不用跟练，也不会断签。</p>
+        <div class="done-row">
+          <button class="btn ghost small" type="button" data-action="open-video" data-video="baduanjin">八段锦 13 分钟</button>
+          <button class="btn ghost small" type="button" data-action="open-video" data-video="stretch">睡前拉伸 12 分钟</button>
+        </div>
+        <div class="done-note"><span>想动一动也可以只做拉伸；如果后来状态好了，点上面的“正常练”或“轻一点”。</span></div>
+      </div>`;
 
+    const hero = rest ? restCard : `
       <div class="card hero">
         <div class="hero-media">
           <img src="${v.cover}" alt="${esc(v.title)}" loading="lazy">
-          <span class="hero-tag ${done ? 'done' : ''}">${done ? '今天已打卡 ✓' : '今日跟练'}</span>
+          <span class="hero-tag ${done ? 'done' : ''}">${done ? '今天已打卡 ✓' : status === 'light' ? '今日轻量版' : '今日跟练'}</span>
         </div>
         <div class="hero-body">
           <div class="hero-title">${v.title}</div>
@@ -532,22 +959,77 @@
             ? `<div class="done-note"><span>今天已记录${c.level === 'min' ? '（轻量完成）' : '完成'}，做得很好。</span><button class="link-btn" type="button" data-action="undo-workout">撤销</button></div>`
             : `<div class="done-row"><button class="btn soft small" type="button" data-action="mark-full">✓ 完成了</button><button class="btn ghost small" type="button" data-action="mark-min">只做了 5 分钟</button></div>`}
         </div>
+      </div>`;
+
+    const modifierHtml = modifier ? `
+      <div class="tip-card modifier-tip">
+        <div class="tip-label">本周调整 · ${modifier.label}</div>
+        <p class="tip-text">${modifier.text}</p>
+      </div>` : '';
+
+    const feedbackHtml = (done && !rest) ? `
+      <div class="sec-head">
+        <h2 class="sec-title">今天练完感觉</h2>
+        <span class="sec-note">点一下，帮我调下周</span>
       </div>
+      <div class="card card-pad feedback-card">
+        <div class="feedback-row">
+          <div class="feedback-label">强度</div>
+          <div class="feedback-options">
+            <button type="button" class="fb-chip ${fb.intensity === 'easy' ? 'active' : ''}" data-action="set-feedback" data-key="intensity" data-value="easy">轻松</button>
+            <button type="button" class="fb-chip ${fb.intensity === 'ok' ? 'active' : ''}" data-action="set-feedback" data-key="intensity" data-value="ok">刚好</button>
+            <button type="button" class="fb-chip ${fb.intensity === 'hard' ? 'active' : ''}" data-action="set-feedback" data-key="intensity" data-value="hard">太累</button>
+          </div>
+        </div>
+        <div class="feedback-row">
+          <div class="feedback-label">咽喉 / 呼吸</div>
+          <div class="feedback-options">
+            <button type="button" class="fb-chip ${fb.throat === 'ok' ? 'active' : ''}" data-action="set-feedback" data-key="throat" data-value="ok">舒服</button>
+            <button type="button" class="fb-chip ${fb.throat === 'mild' ? 'active' : ''}" data-action="set-feedback" data-key="throat" data-value="mild">干痒微喘</button>
+            <button type="button" class="fb-chip ${fb.throat === 'bad' ? 'active' : ''}" data-action="set-feedback" data-key="throat" data-value="bad">明显不适</button>
+          </div>
+        </div>
+      </div>` : '';
+
+    const stage = stageSummary();
+    const finishedCard = info.finished ? `
+      <div class="card card-pad" style="margin-bottom:14px;background:linear-gradient(135deg,#F2F8F0,#FFFDF8);border-color:#DCE8D9">
+        <b style="font-size:13px">4 周阶段完成 🎉</b>
+        <div class="small-note" style="margin:5px 0 8px">力量完成 ${stage.strengthDone}/${stage.strengthPlanned} 次；总打卡 ${stage.done}/28 天；太累 ${stage.hard} 次；咽喉不适 ${stage.throatBad} 次。</div>
+        <div class="small-note" style="margin:0 0 11px">第 5 周起可以先按第 4 周巩固；想重新开始也可以点下面按钮（历史记录保留）。</div>
+        <button class="btn soft small" type="button" data-action="restart-plan">从今天重新开始 4 周</button>
+      </div>` : '';
+
+    return `
+      <div class="page-head">
+        <div class="eyebrow">${greeting()} · 轻盈 28</div>
+        <h1 class="page-title">${pageTitle}</h1>
+        <p class="page-sub">${pageSub}</p>
+        <div class="top-chips">${chips.join('')}</div>
+      </div>
+
+      ${noticeHtml}
+      ${statusCard}
+      ${lightTip}
+      ${finishedCard}
+
+      ${hero}
 
       <div class="tip-card">
         <div class="tip-label">本周提示 · 第 ${week} 周 · ${wi.focus}</div>
         <p class="tip-text">${wi.text}</p>
       </div>
+      ${modifierHtml}
 
       ${!info.finished ? `
       <div class="sec-head">
         <h2 class="sec-title">本周节奏</h2>
-        <span class="sec-note">${weekDone}/7 天已跟练</span>
+        <span class="sec-note">${weekActive}/7 天已记录（含休息）</span>
       </div>
       <div class="card week-strip">${weekDots}</div>` : `
       <div class="card card-pad" style="margin-top:14px">
         <b style="font-size:13px">巩固期怎么练</b>
-        <div class="small-note" style="margin:4px 0 0">保持每周 3 次力量、2 次走路、2 天拉伸/八段锦；不用再追强度。</div>
+        <div class="small-note" style="margin:4px 0 0">第 5 周起先按第 4 周的内容继续；保持 3 次力量、2 次走路、2 天恢复。等你有反馈再调整下一阶段。</div>
       </div>`}
 
       <div class="sec-head">
@@ -558,10 +1040,15 @@
         <div class="check-list">${checks}</div>
       </div>
 
+      ${feedbackHtml}
+
       <div class="safety-line">
         ${ICON.info}
-        <span>强度底线：能完整说一句话。胸闷、头晕、心慌、喘到说不出话就停。如果喘气是医生诊断过的问题，按医嘱来。</span>
+        <span>强度底线：能说短句。咽干、咳嗽、胸闷、头晕、气短明显就停；急性咽炎、发热或明显不适时休息。本应用不替代医疗建议。</span>
       </div>
+      <p style="text-align:center;margin:14px 0 0">
+        <button class="link-btn" type="button" data-action="show-stage-guide" style="font-size:11px;color:var(--muted)">查看本阶段说明与设计依据</button>
+      </p>
     `;
   }
 
@@ -587,24 +1074,27 @@
     if (!ui.planWeek) ui.planWeek = info.before ? 1 : info.week;
     const week = Math.min(4, Math.max(1, Number(ui.planWeek) || 1));
     const wi = WEEK_INFO[week];
+    const modifier = getWeekModifier(week);
     const tabs = [1, 2, 3, 4].map(w => `
       <button type="button" class="week-tab ${w === week ? 'active' : ''}" data-action="switch-plan-week" data-week="${w}">第 ${w} 周</button>
     `).join('');
 
-    const cards = DAY_PLAN.map((day, idx) => {
+    const cards = daysForWeek(week).map((day, idx) => {
       const date = addDays(state.startDate, (week - 1) * 7 + idx);
       const v = VIDEOS[day.key];
       const done = isDone(date);
+      const restDay = isRestDay(date);
       const isToday = date === today;
       const tn = targetNote(day.key, week);
       return `
-        <div class="card day-card ${done ? 'is-done' : ''} ${isToday ? 'is-today' : ''}">
+        <div class="card day-card ${done || restDay ? 'is-done' : ''} ${isToday ? 'is-today' : ''}">
           <div class="day-thumb"><img src="${v.cover}" alt="${esc(v.title)}" loading="lazy"></div>
           <div class="day-info">
             <div class="day-kicker">
               D${idx + 1} · ${shortDate(date)}
               ${isToday ? '<span class="badge">今天</span>' : ''}
               ${done ? '<span class="badge rose">已完成</span>' : ''}
+              ${restDay && !done ? '<span class="badge sand">休息</span>' : ''}
             </div>
             <div class="day-title">${v.title}</div>
             <div class="day-meta">${v.owner} · ${v.minutes} 分钟 · ${day.note}</div>
@@ -625,9 +1115,12 @@
 
     return `
       <div class="page-head">
-        <div class="eyebrow">4 周地图</div>
+        <div class="eyebrow">4 周阶段</div>
         <h1 class="page-title">这一周，做什么</h1>
-        <p class="page-sub">每个视频都无跳跃、低冲击；按自己的呼吸节奏来。</p>
+        <p class="page-sub">3 次哑铃 + 2 次中等有氧 + 2 天恢复；2 kg 固定重量，靠组数、节奏和动作变化进阶。</p>
+        <div style="margin-top:11px">
+          <button class="btn ghost small" type="button" data-action="show-stage-guide">查看本阶段说明与设计依据</button>
+        </div>
       </div>
       <div class="week-tabs">${tabs}</div>
       <div class="card card-pad" style="margin-bottom:12px;background:linear-gradient(135deg,#F7F1E6,#FFFDF8)">
@@ -638,6 +1131,11 @@
         </div>
         <p class="small-note" style="margin:10px 0 0">${wi.text}</p>
       </div>
+      ${modifier ? `
+      <div class="tip-card modifier-tip" style="margin-top:0;margin-bottom:12px">
+        <div class="tip-label">本周调整 · ${modifier.label}</div>
+        <p class="tip-text">${modifier.text}</p>
+      </div>` : ''}
       ${cards}
       <div class="sec-head"><h2 class="sec-title">备选视频</h2><span class="sec-note">想换动作时</span></div>
       ${renderAltCard('barre', '备选 · 腿 / 臀', '替代腿日，或当臀腿加练')}
@@ -645,7 +1143,7 @@
       <div class="card card-pad">${progression}</div>
       <div class="tip-card">
         <div class="tip-label">给怕变壮的你</div>
-        <p class="tip-text">女性睾酮水平低，居家用轻重量、少组数，不会练成“金刚芭比”。哑铃的作用是让线条紧致、体态更好；视频里的“瘦手臂/瘦腿”是塑形，不是局部减脂——脂肪是全身一起下降的。</p>
+        <p class="tip-text">女性睾酮水平低，每周 3 次、2 kg 小哑铃，不会练成“金刚芭比”。哑铃的作用是让线条紧致、体态更好；视频里的“瘦手臂/瘦腿”是塑形，不是局部减脂——脂肪是全身一起下降的。</p>
       </div>
       <div class="safety-line">
         ${ICON.info}
@@ -765,6 +1263,7 @@
     const ms = sortedMeasures();
     const streak = currentStreak();
     const total = totalWorkouts();
+    const stage = stageSummary();
     const firstW = ws[0];
     const lastW = ws[ws.length - 1];
     const wDelta = ws.length >= 2 ? lastW.kg - firstW.kg : null;
@@ -776,9 +1275,10 @@
     for (let i = 0; i < 28; i += 1) {
       const d = addDays(state.startDate, i);
       const done = isDone(d);
+      const restDay = isRestDay(d);
       const isToday = d === today;
       const future = diffDays(today, d) > 0;
-      grid += `<div class="day28 ${done ? 'done' : ''} ${isToday ? 'today' : ''} ${future ? 'future' : ''}" title="${d}">${i + 1}</div>`;
+      grid += `<div class="day28 ${done ? 'done' : restDay ? 'rest' : ''} ${isToday ? 'today' : ''} ${future ? 'future' : ''}" title="${d}">${i + 1}</div>`;
     }
 
     const weightEntries = ws.slice().reverse().slice(0, 4).map(w => `
@@ -811,8 +1311,8 @@
         <div class="stat"><div class="stat-label">腰围变化</div><div class="stat-value">${waistDelta === null ? '—' : `${signed(waistDelta, 1)}<small>cm</small>`}</div><div class="stat-note">${waistRows.length >= 2 ? '最近 − 最早' : '记录至少 2 次'}</div></div>
       </div>
 
-      <div class="sec-head"><h2 class="sec-title">28 天足迹</h2><span class="sec-note">已跟练 ${total}/28 天</span></div>
-      <div class="card"><div class="grid-28">${grid}</div></div>
+      <div class="sec-head"><h2 class="sec-title">28 天足迹</h2><span class="sec-note">已跟练 ${stage.done}/28 天${stage.rest ? ` · 休息 ${stage.rest} 天` : ''}</span></div>
+      <div class="card"><div class="grid-28">${grid}</div><div class="small-note" style="padding:0 16px 14px;margin:0">深绿 = 跟练记录；浅沙 = 休息记录。</div></div>
 
       <div class="sec-head"><h2 class="sec-title">体重</h2><span class="sec-note">每周一次就够</span></div>
       <div class="card">
@@ -861,6 +1361,28 @@
     const secureNote = window.isSecureContext
       ? ''
       : '<div class="sheet-note">当前是 HTTP 地址：打卡功能正常，但 iPhone 离线安装需要 HTTPS 部署；安装说明里有详细步骤。</div>';
+    const backups = readBackups();
+    const backupRows = backups.length ? backups.map(b => {
+      const d = b.data || {};
+      const checkCount = Object.keys(d.checks || {}).length;
+      const weightCount = Array.isArray(d.weights) ? d.weights.length : 0;
+      const measureCount = Array.isArray(d.measures) ? d.measures.length : 0;
+      let timeText = '';
+      try {
+        const t = new Date(b.createdAt);
+        timeText = `${t.getMonth() + 1} 月 ${t.getDate()} 日 ${pad2(t.getHours())}:${pad2(t.getMinutes())}`;
+      } catch (err) {
+        timeText = '';
+      }
+      return `
+        <div class="entry backup-row">
+          <div>
+            <strong>${esc(b.label || '备份')}</strong>
+            <div class="backup-meta">${timeText} · 打卡 ${checkCount} 天 · 体重 ${weightCount} 条 · 围度 ${measureCount} 条</div>
+          </div>
+          <button class="btn ghost tiny" type="button" data-action="restore-backup" data-id="${esc(b.id)}">恢复</button>
+        </div>`;
+    }).join('') : '<div class="small-note" style="margin:8px 0 0">还没有备份。点“立即备份”会保存当前进度；升级、导入、清空前也会自动备份。</div>';
     return `
       <div class="page-head">
         <div class="eyebrow">我的</div>
@@ -871,8 +1393,8 @@
       <div class="sec-head"><h2 class="sec-title">计划设置</h2><span class="sec-note">随时可以改</span></div>
       <div class="settings-group">
         <div class="setting-row">
-          <div><div class="label">开始日期</div><div class="hint">第 1 天从这一天算起</div></div>
-          <input type="date" id="startDateInput" value="${state.startDate}" aria-label="开始日期">
+          <div><div class="label">本阶段开始日期</div><div class="hint">第 1 天从这一天算起</div></div>
+          <input type="date" id="startDateInput" value="${state.startDate}" aria-label="本阶段开始日期">
         </div>
         <div class="setting-row">
           <div><div class="label">日历提醒时间</div><div class="hint">只用于下载 .ics 日历提醒</div></div>
@@ -892,12 +1414,18 @@
       </div>
       <div class="data-card card" style="margin-top:9px">
         <h3>数据备份</h3>
-        <p>数据存在本机浏览器里；清缓存、换手机或换浏览器前，先导出备份。</p>
+        <p>更新内容或页面不会清掉打卡、体重和围度。升级、导入、清空前会自动备份；换手机或清缓存前，也建议导出一份文件。</p>
         <div class="btn-row">
-          <button class="btn ghost small" type="button" data-action="export-data">导出备份</button>
-          <button class="btn ghost small" type="button" data-action="import-data">导入备份</button>
+          <button class="btn soft small" type="button" data-action="create-backup">立即备份</button>
+          <button class="btn ghost small" type="button" data-action="export-data">导出文件</button>
+          <button class="btn ghost small" type="button" data-action="import-data">导入文件（合并）</button>
         </div>
         <input type="file" id="importFile" accept="application/json,.json" hidden>
+      </div>
+      <div class="data-card card" style="margin-top:9px">
+        <h3>历史备份</h3>
+        <p>自动保留最近 ${MAX_BACKUPS} 份。恢复前会先备份当前状态；恢复会替换当前数据，请确认后再点。</p>
+        <div class="entry-list">${backupRows}</div>
       </div>
       <div class="data-card card" style="margin-top:9px">
         <h3>检查更新</h3>
@@ -909,7 +1437,7 @@
       </div>
       <div class="data-card card" style="margin-top:9px">
         <h3>清空数据</h3>
-        <p>会删除打卡、体重和围度记录；开始日期会恢复为今天。</p>
+        <p>会删除打卡、体重、围度、反馈记录；清空前会自动备份，可在“历史备份”里恢复。开始日期会恢复为今天。</p>
         <button class="btn danger small" type="button" data-action="reset-data">清空所有记录</button>
       </div>
 
@@ -988,6 +1516,35 @@
     if (sheet && !sheet.hidden) {
       sheet.hidden = true;
       document.body.style.overflow = '';
+    }
+  }
+
+  function stageGuideHtml() {
+    const g = stageGuide();
+    const sections = (g.sections || []).map(s => `
+      <div class="guide-block">
+        <h3>${esc(s.title || '')}</h3>
+        ${s.text ? `<p>${esc(s.text)}</p>` : ''}
+        ${Array.isArray(s.items) && s.items.length ? `<ul>${s.items.map(item => `<li>${esc(item)}</li>`).join('')}</ul>` : ''}
+      </div>`).join('');
+    return `
+      <p class="guide-sub">${esc(g.subtitle || '')}</p>
+      ${sections}
+      <button class="btn primary block" type="button" data-action="accept-guide" style="margin-top:14px">我已知晓，开始训练</button>`;
+  }
+
+  function showStageGuide() {
+    const g = stageGuide();
+    openSheet(g.title || '本阶段说明', stageGuideHtml());
+  }
+
+  let guidePrompted = false;
+  function maybeShowStageGuide() {
+    if (guidePrompted) return;
+    const g = stageGuide();
+    if (g && g.id && state.stageGuideId !== g.id) {
+      guidePrompted = true;
+      showStageGuide();
     }
   }
 
@@ -1118,15 +1675,15 @@
     ];
     for (let i = 0; i < 28; i += 1) {
       const date = addDays(state.startDate, i);
-      const day = DAY_PLAN[i % 7];
       const week = Math.floor(i / 7) + 1;
+      const day = daysForWeek(week)[i % 7];
       const v = VIDEOS[day.key];
       const label = day.alt ? `${v.title}，或 ${VIDEOS[day.alt].title}` : v.title;
       const desc = [
         `第 ${week} 周 · D${(i % 7) + 1}`,
         v.title,
         videoUrl(day.key),
-        '强度底线：能完整说一句话；喘了就停。',
+        '强度底线：能说短句；咽干、咳嗽、胸闷、头晕就停。',
         `打开轻盈28打卡：${appUrl}`
       ].join('\n');
       lines.push(
@@ -1174,15 +1731,65 @@
         openVideoWeb(el.dataset.video);
         break;
       case 'mark-full': {
+        if (statusOf(todayStr()) === 'rest') setStatus(todayStr(), 'normal');
         markWorkout(todayStr(), 'full');
         render();
         toast('今天完成啦，做得很好');
         break;
       }
       case 'mark-min': {
+        if (statusOf(todayStr()) === 'rest') setStatus(todayStr(), 'normal');
         markWorkout(todayStr(), 'min');
         render();
         toast('5 分钟也算，连续性最重要');
+        break;
+      }
+      case 'set-status': {
+        const value = el.dataset.status;
+        if (!['normal', 'light', 'rest'].includes(value)) break;
+        setStatus(todayStr(), value);
+        render();
+        if (value === 'normal') toast('今天按正常强度来');
+        else if (value === 'light') toast('今天按轻量版，少做一点');
+        else toast('今天先休息，不算断签');
+        break;
+      }
+      case 'set-feedback': {
+        const key = el.dataset.key;
+        const value = el.dataset.value;
+        if (!['intensity', 'throat'].includes(key)) break;
+        setFeedback(todayStr(), key, value);
+        render();
+        break;
+      }
+      case 'show-stage-guide':
+        showStageGuide();
+        break;
+      case 'accept-guide': {
+        state.stageGuideId = stageGuide().id || '';
+        saveState();
+        closeSheet();
+        render();
+        toast('知道了，开始吧');
+        break;
+      }
+      case 'create-backup': {
+        const item = addBackup('手动备份', state);
+        render();
+        toast(item ? '已保存一份备份' : '备份失败，请检查浏览器存储');
+        break;
+      }
+      case 'restore-backup': {
+        const backup = readBackups().find(b => b.id === el.dataset.id);
+        if (!backup) { toast('没有找到这份备份'); break; }
+        if (!window.confirm('恢复会替换当前数据；恢复前会先自动备份当前状态。继续吗？')) break;
+        addBackup('恢复前的自动备份', state);
+        state = normalizeState(backup.data);
+        saveState();
+        ui.planWeek = null;
+        render();
+        window.scrollTo(0, 0);
+        toast('已恢复备份');
         break;
       }
       case 'undo-workout': {
@@ -1196,6 +1803,7 @@
         const date = todayStr();
         const current = checkOf(date);
         const next = !current[key];
+        if (key === 'workout' && next && statusOf(date) === 'rest') setStatus(date, 'normal');
         setCheck(date, key, next);
         render();
         if (next && key === 'workout') toast('已记录今天的跟练');
@@ -1232,14 +1840,15 @@
         document.getElementById('importFile')?.click();
         break;
       case 'reset-data':
-        if (window.confirm('确定清空所有打卡、体重和围度记录吗？此操作不可撤销。')) {
+        if (window.confirm('确定清空所有打卡、体重、围度和反馈记录吗？清空前会自动备份，可在“历史备份”里恢复。')) {
+          addBackup('清空前的自动备份', state);
           state = freshState();
           saveState();
           ui.view = 'today';
           ui.planWeek = null;
           render();
           window.scrollTo(0, 0);
-          toast('已清空，从今天重新开始');
+          toast('已清空，可在历史备份里恢复');
         }
         break;
       case 'delete-weight': {
@@ -1360,15 +1969,16 @@
       reader.onload = () => {
         try {
           const parsed = JSON.parse(String(reader.result));
-          if (!window.confirm('导入会覆盖当前设备上的打卡数据，继续吗？')) {
+          if (!window.confirm('导入会合并到当前数据（同一天以文件为准），并先自动备份当前状态。继续吗？')) {
             target.value = '';
             return;
           }
-          state = normalizeState(parsed);
+          addBackup('导入前的自动备份', state);
+          state = mergeStateFromImport(state, parsed);
           saveState();
           ui.planWeek = null;
           render();
-          toast('数据已导入');
+          toast('已合并导入，可在历史备份恢复');
         } catch (err) {
           toast('文件格式不对，导入失败');
         }
@@ -1429,5 +2039,11 @@
   }
 
   render();
-  loadRemoteContent(false);
+  const guideTimer = setTimeout(() => {
+    if (!state.stageGuideId) maybeShowStageGuide();
+  }, 900);
+  loadRemoteContent(false).then(() => {
+    clearTimeout(guideTimer);
+    maybeShowStageGuide();
+  });
 })();
